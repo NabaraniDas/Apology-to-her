@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Just a Gentle Sorry</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #fff6f9, #eef7ff);
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card {
+      background: white;
+      width: 92%;
+      max-width: 440px;
+      padding: 34px;
+      border-radius: 26px;
+      box-shadow: 0 25px 55px rgba(0,0,0,0.08);
+      text-align: center;
+      animation: softIn 1.4s ease;
+    }
+
+    .icon {
+      font-size: 30px;
+      margin-bottom: 12px;
+      animation: breathe 3s infinite;
+    }
+
+    h1 {
+      color: #ff7fa3;
+      font-size: 24px;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+
+    p {
+      color: #555;
+      font-size: 15.6px;
+      line-height: 1.7;
+      margin: 14px 0;
+    }
+
+    .btn {
+      margin-top: 22px;
+      background: #ff7fa3;
+      color: white;
+      border: none;
+      padding: 12px 26px;
+      border-radius: 40px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 8px 20px rgba(255,127,163,0.35);
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 26px rgba(255,127,163,0.45);
+    }
+
+    .hidden {
+      display: none;
+      margin-top: 20px;
+      font-size: 14.5px;
+      color: #666;
+      animation: fadeIn 1s ease;
+    }
+
+    .soft {
+      color: #888;
+      font-size: 13.5px;
+      margin-top: 12px;
+    }
+
+    @keyframes softIn {
+      from { opacity: 0; transform: translateY(25px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes breathe {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.12); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="icon">🤍</div>
+
+    <h1>This is just a calm, honest sorry</h1>
+
+    <p>
+      I want to start by saying this gently:
+      I’m really sorry for making you feel awkward.
+    </p>
+
+    <p>
+      When I sent that message, I didn’t pause enough to think about
+      how it might feel on your side — and that was my mistake.
+    </p>
+
+    <p>
+      Your comfort matters.
+      Your mood matters.
+      And I hate knowing I became the reason it felt off.
+    </p>
+
+    <p>
+      I don’t want our conversations to ever feel heavy,
+      uncomfortable, or confusing for you.
+    </p>
+
+    <button class="btn" onclick="show()">A small note 🌸</button>
+
+    <div id="extra" class="hidden">
+      If you’re reading this right now,
+      I hope your heart feels a little lighter than before.
+      <br><br>
+      You don’t owe me a reply.
+      Take your time. Be okay first 🤍
+    </div>
+
+    <div class="soft">
+      Sent with care, not expectations
+    </div>
+  </div>
+
+  <script>
+    function show() {
+      document.getElementById("extra").style.display = "block";
+    }
+  </script>
+
+</body>
+  </html>
